@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/zenxds/redis-promisify#readme",
   "dependencies": {
-    "redis": "^2.8.0",
+    "redis": "^3.1.1",
     "redis-commands": "^1.4.0"
   },
   "devDependencies": {
